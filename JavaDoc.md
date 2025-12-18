@@ -10,3 +10,4 @@ javadoc MojaKlasa.java
 javadoc *.java`
 
 ## Wynik
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d391d29e-576f-4e68-bfea-af0449b2373e" />
